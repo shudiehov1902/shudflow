@@ -522,29 +522,40 @@
       transform: translateY(-2px);
     }
 
-    .hero-stats {
+    .hero-industries {
       display: flex;
-      gap: 48px;
+      align-items: center;
+      gap: 16px;
       margin-top: 72px;
       flex-wrap: wrap;
     }
 
-    .stat-number {
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 36px;
-      color: var(--ink);
-      line-height: 1;
-      display: block;
-    }
-
-    .stat-label {
+    .hero-industries-label {
       font-family: var(--font-body);
-      font-weight: 400;
+      font-weight: 500;
       font-size: 13px;
       color: var(--ink-muted);
-      display: block;
-      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .industry-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--raised);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 14px;
+    }
+
+    .industry-icon {
+      font-size: 16px;
+      line-height: 1;
     }
 
     /* Reveal animations */
@@ -576,7 +587,7 @@
 
     @media (max-width: 768px) {
       .hero-content { padding: 0 24px; }
-      .hero-stats { gap: 32px; }
+      .hero-industries { gap: 12px; }
     }
 
     /* ─── About ─────────────────────────────────────────────── */
@@ -1287,19 +1298,11 @@
         <a href="#cases"   class="btn-ghost"   data-i18n="hero_cta2">See our work</a>
       </div>
 
-      <div class="hero-stats reveal reveal-d5" id="heroStats">
-        <div class="stat-item">
-          <span class="stat-number" data-count="4">0</span>
-          <span class="stat-label">workflows built</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="3">0</span>
-          <span class="stat-label">bots deployed</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="100" data-suffix="%">0</span>
-          <span class="stat-label">human-in-the-loop</span>
-        </div>
+      <div class="hero-industries reveal reveal-d5" id="heroIndustries">
+        <span class="hero-industries-label" data-i18n="hero_industries_label">Built for</span>
+        <span class="industry-chip"><span class="industry-icon">🦷</span><span data-i18n="hero_industry_1">Dental clinics</span></span>
+        <span class="industry-chip"><span class="industry-icon">💈</span><span data-i18n="hero_industry_2">Barbershops</span></span>
+        <span class="industry-chip"><span class="industry-icon">🚗</span><span data-i18n="hero_industry_3">Auto services</span></span>
       </div>
 
     </div>
@@ -1513,6 +1516,8 @@
         hero_h1_line1: 'Automate what', hero_h1_line2: 'should', hero_h1_gradient: 'flow.',
         hero_sub: 'We build intelligent systems that capture leads, qualify them with AI, and keep your team focused on what matters.',
         hero_cta1: 'Start a project →', hero_cta2: 'See our work',
+        hero_industries_label: 'Built for',
+        hero_industry_1: 'Dental clinics', hero_industry_2: 'Barbershops', hero_industry_3: 'Auto services',
         about_eyebrow: "Who's behind this", about_h2: "Hi, I'm Vladyslav.",
         about_text: "I'm a software engineer turned automation builder. I started Shudflow because I kept seeing the same problem: small businesses losing leads simply because no one could respond fast enough. I build systems that fix exactly that — fast, reliable, and always reviewed by a human before anything goes out.",
         about_location: 'Based in Bratislava · Working with businesses worldwide',
@@ -1530,6 +1535,8 @@
         hero_h1_line1: 'Автоматизируй то, что', hero_h1_line2: 'должно', hero_h1_gradient: 'течь.',
         hero_sub: 'Создаём интеллектуальные системы, которые захватывают лиды, квалифицируют их с помощью AI и позволяют вашей команде сосредоточиться на главном.',
         hero_cta1: 'Начать проект →', hero_cta2: 'Смотреть работы',
+        hero_industries_label: 'Работаем с',
+        hero_industry_1: 'Стоматологии', hero_industry_2: 'Барбершопы', hero_industry_3: 'Автосервисы',
         about_eyebrow: 'Кто за этим стоит', about_h2: 'Привет, я Владислав.',
         about_text: 'Я инженер-программист, который стал строителем автоматизации. Я основал Shudflow, потому что постоянно видел одну и ту же проблему: малый бизнес теряет лиды просто потому, что никто не успевает ответить достаточно быстро. Я создаю системы, которые решают именно это — быстро, надёжно и всегда с проверкой человеком перед тем, как что-либо отправляется клиенту.',
         about_location: 'Базируюсь в Братиславе · Работаю с бизнесами по всему миру',
@@ -1547,6 +1554,8 @@
         hero_h1_line1: 'Автоматизуй те, що', hero_h1_line2: 'має', hero_h1_gradient: 'текти.',
         hero_sub: 'Будуємо інтелектуальні системи, які захоплюють ліди, кваліфікують їх за допомогою AI і дозволяють вашій команді зосередитися на головному.',
         hero_cta1: 'Почати проект →', hero_cta2: 'Дивитись роботи',
+        hero_industries_label: 'Працюємо з',
+        hero_industry_1: 'Стоматології', hero_industry_2: 'Барбершопи', hero_industry_3: 'Автосервіси',
         about_eyebrow: 'Хто за цим стоїть', about_h2: 'Привіт, я Владислав.',
         about_text: 'Я інженер-програміст, який став будівничим автоматизації. Я заснував Shudflow, бо постійно бачив одну й ту саму проблему: малий бізнес втрачає ліди просто тому, що ніхто не встигає відповісти достатньо швидко. Я створюю системи, які вирішують саме це — швидко, надійно і завжди з перевіркою людиною перед тим, як щось надсилається клієнту.',
         about_location: 'Базуюся в Братиславі · Працюю з бізнесами по всьому світу',
@@ -1564,6 +1573,8 @@
         hero_h1_line1: 'Automatizuj to, čo', hero_h1_line2: 'má', hero_h1_gradient: 'tiecť.',
         hero_sub: 'Vytvárame inteligentné systémy, ktoré zachytávajú potenciálnych klientov, kvalifikujú ich pomocou AI a umožňujú vášmu tímu sústrediť sa na podstatné veci.',
         hero_cta1: 'Začať projekt →', hero_cta2: 'Pozrieť práce',
+        hero_industries_label: 'Pre koho',
+        hero_industry_1: 'Zubné ambulancie', hero_industry_2: 'Barbershopy', hero_industry_3: 'Autoservisy',
         about_eyebrow: 'Kto za tým stojí', about_h2: 'Ahoj, som Vladyslav.',
         about_text: 'Som softvérový inžinier, ktorý sa stal staviteľom automatizácie. Založil som Shudflow, pretože som stále videl ten istý problém: malé firmy strácajú potenciálnych klientov len preto, že nikto nestihne odpovedať dostatočne rýchlo. Vytváram systémy, ktoré presne to riešia — rýchlo, spoľahlivo a vždy skontrolované človekom, kým niečo odíde von.',
         about_location: 'Sídlim v Bratislave · Spolupracujem s firmami z celého sveta',
@@ -1651,36 +1662,6 @@
       hero.addEventListener('mouseleave', function () {
         glow.style.left = '-9999px';
         glow.style.top  = '-9999px';
-      });
-    })();
-
-    /* Stat counter animation — starts on load after hero reveal */
-    (function () {
-      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      function easeOutQuart(t) { return 1 - Math.pow(1 - t, 4); }
-
-      function animateCount(el, target, suffix, duration) {
-        var start = performance.now();
-        (function step(now) {
-          var elapsed  = now - start;
-          var progress = Math.min(elapsed / duration, 1);
-          el.textContent = Math.round(easeOutQuart(progress) * target) + suffix;
-          if (progress < 1) requestAnimationFrame(step);
-        })(start);
-      }
-
-      function initCounters() {
-        document.querySelectorAll('[data-count]').forEach(function (el) {
-          var target = parseInt(el.dataset.count, 10);
-          var suffix = el.dataset.suffix || '';
-          if (prefersReduced) { el.textContent = target + suffix; return; }
-          animateCount(el, target, suffix, 1500);
-        });
-      }
-
-      document.addEventListener('DOMContentLoaded', function () {
-        setTimeout(initCounters, 800);
       });
     })();
 
