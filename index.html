@@ -399,7 +399,7 @@
     .flow-path {
       fill: none;
       stroke-width: 1.2;
-      opacity: 0.4;
+      opacity: 0.45;
       stroke-dasharray: 2000;
       stroke-dashoffset: 2000;
       animation: drawPath linear infinite;
@@ -409,7 +409,7 @@
     .flow-path-2 { animation-duration: 14s; }
     .flow-path-3 { animation-duration: 18s; stroke-width: 1.5; }
     .flow-path-4 { animation-duration: 12s; }
-    .flow-path-5 { animation-duration: 16s; stroke-width: 1; opacity: 0.3; }
+    .flow-path-5 { animation-duration: 16s; stroke-width: 1; opacity: 0.35; }
 
     .hero-mouse-glow {
       position: absolute;
@@ -432,6 +432,15 @@
       align-items: flex-start;
       max-width: 800px;
       padding: 0 48px;
+    }
+
+    .hero-content::before {
+      content: '';
+      position: absolute;
+      inset: -60px;
+      z-index: -1;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 30% 40%, rgba(6, 8, 13, 0.65), transparent 70%);
     }
 
     .hero-eyebrow {
