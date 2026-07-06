@@ -459,6 +459,19 @@
       color: var(--flow);
     }
 
+    .hero-tagline {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 16px;
+      color: var(--ink-muted);
+      margin-top: 12px;
+    }
+
+    .hero-tagline em {
+      font-style: italic;
+      color: var(--flow);
+    }
+
     .hero-sub {
       font-family: var(--font-body);
       font-weight: 400;
@@ -1406,13 +1419,15 @@
 
         <div class="hero-copy">
 
-          <span class="hero-eyebrow reveal reveal-d1" data-i18n="hero_eyebrow">AI for dental clinics</span>
+          <span class="hero-eyebrow reveal reveal-d1" data-i18n="hero_eyebrow">AI for appointment-based businesses</span>
 
           <h1 class="hero-title reveal reveal-d2">
-            <span data-i18n="hero_h1_line1">Patients who went quiet</span><br><span data-i18n="hero_h1_line2">aren't lost. They're</span> <span class="accent-text" data-i18n="hero_h1_accent">unrecalled.</span>
+            <span data-i18n="hero_h1_line1">Clients who went quiet</span><br><span data-i18n="hero_h1_line2">aren't lost. They're</span> <span class="accent-text" data-i18n="hero_h1_accent">overdue.</span>
           </h1>
 
-          <p class="hero-sub reveal reveal-d3" data-i18n="hero_sub">We message every patient who hasn't booked in 3–6+ months, get them back on your calendar, and hand your front desk a confirmed slot — not another lead to chase.</p>
+          <p class="hero-tagline reveal reveal-d2">Automate what <em>should flow</em>.</p>
+
+          <p class="hero-sub reveal reveal-d3" data-i18n="hero_sub">We message every client who hasn't booked in weeks or months, get them back on your calendar, and hand your front desk a confirmed slot — not another lead to chase.</p>
 
           <div class="hero-actions reveal reveal-d4">
             <a href="#contact" class="btn-primary" data-i18n="hero_cta1">Get your Win-Back Engine →</a>
@@ -1452,7 +1467,7 @@
   </section>
 
   <div class="recall-timeline" aria-label="Recall timeline example">
-    <span class="hero-eyebrow" data-i18n="recall_caption">One patient, one recall cycle</span>
+    <span class="hero-eyebrow" data-i18n="recall_caption">One client, one recall cycle</span>
     <svg class="recall-line" viewBox="0 0 1200 110" preserveAspectRatio="none" role="img" aria-hidden="true">
       <path class="recall-path" d="M 20 70 C 220 25, 380 115, 600 65 S 860 15, 1000 55 S 1140 90, 1180 60" />
       <circle class="recall-dot" cx="20" cy="70" r="6" />
@@ -1497,7 +1512,7 @@
       <div class="service-card service-card--flagship">
         <span class="service-icon">🔁</span>
         <h3 data-i18n="svc_winback_h3">Win-Back Engine</h3>
-        <p data-i18n="svc_winback_p">Messages every patient who hasn't booked in 3–6+ months, gets a reply, and puts a confirmed slot on your calendar — not just a name on a list.</p>
+        <p data-i18n="svc_winback_p">Messages every client who hasn't booked in 3–6+ months, gets a reply, and puts a confirmed slot on your calendar — not just a name on a list.</p>
       </div>
 
       <div class="service-card">
@@ -1515,7 +1530,7 @@
       <div class="service-card">
         <span class="service-icon">⭐</span>
         <h3 data-i18n="svc_reviews_h3">AI Review Management</h3>
-        <p data-i18n="svc_reviews_p">Requests a review after every visit, flags unhappy patients before they post, and drafts replies for you to approve.</p>
+        <p data-i18n="svc_reviews_p">Requests a review after every visit, flags unhappy clients before they post, and drafts replies for you to approve.</p>
       </div>
 
       <div class="service-card">
@@ -1533,7 +1548,7 @@
       <div class="service-card">
         <span class="service-icon">🔗</span>
         <h3 data-i18n="svc_crm_h3">CRM Integration</h3>
-        <p data-i18n="svc_crm_p">Google Sheets, Notion, or your existing patient system — synced automatically.</p>
+        <p data-i18n="svc_crm_p">Google Sheets, Notion, or your existing client system — synced automatically.</p>
       </div>
 
       <div class="service-card">
@@ -1689,14 +1704,14 @@
     var translations = {
       en: {
         nav_services: 'Services', nav_cases: 'Cases', nav_contact: 'Contact', nav_cta: 'Start project',
-        hero_eyebrow: 'AI for dental clinics',
-        hero_h1_line1: "Patients who went quiet", hero_h1_line2: "aren't lost. They're", hero_h1_accent: 'unrecalled.',
-        hero_sub: "We message every patient who hasn't booked in 3–6+ months, get them back on your calendar, and hand your front desk a confirmed slot — not another lead to chase.",
+        hero_eyebrow: 'AI for appointment-based businesses',
+        hero_h1_line1: "Clients who went quiet", hero_h1_line2: "aren't lost. They're", hero_h1_accent: 'overdue.',
+        hero_sub: "We message every client who hasn't booked in weeks or months, get them back on your calendar, and hand your front desk a confirmed slot — not another lead to chase.",
         hero_cta1: 'Get your Win-Back Engine →', hero_cta2: 'See it in action',
         phone_header_name: 'Riverside Dental — Recall Bot', phone_header_status: 'online',
         phone_msg_1: "Hi Sarah, it's been 4 months since your last cleaning. Dr. Kim has a slot Thursday at 2:00 PM — want it?",
         phone_msg_2: "Oh yes, I've been meaning to book 🙏",
-        recall_caption: 'One patient, one recall cycle',
+        recall_caption: 'One client, one recall cycle',
         recall_label_1: '8mo ago', recall_label_2: '6mo ago', recall_label_3: '4mo ago',
         recall_label_4: '3mo ago', recall_label_5: 'Silent', recall_label_6: 'Rebooked',
         about_eyebrow: "Who's behind this", about_h2: "Hi, I'm Vladyslav.",
@@ -1704,19 +1719,19 @@
         about_location: 'Based in Bratislava · Working with businesses worldwide',
         services_eyebrow: 'What we automate', services_h2: 'Systems built to fill your schedule.',
         svc_winback_h3: 'Win-Back Engine',
-        svc_winback_p: "Messages every patient who hasn't booked in 3–6+ months, gets a reply, and puts a confirmed slot on your calendar — not just a name on a list.",
+        svc_winback_p: "Messages every client who hasn't booked in 3–6+ months, gets a reply, and puts a confirmed slot on your calendar — not just a name on a list.",
         svc_noshow_h3: 'No-show Reduction',
         svc_noshow_p: 'Automatic reminders and confirmations before every appointment. Fewer empty chairs, less time spent calling.',
         svc_booking_h3: 'Booking Bot',
         svc_booking_p: 'No website, no CRM? A booking bot on WhatsApp or Telegram takes appointments straight into your calendar.',
         svc_reviews_h3: 'AI Review Management',
-        svc_reviews_p: 'Requests a review after every visit, flags unhappy patients before they post, and drafts replies for you to approve.',
+        svc_reviews_p: 'Requests a review after every visit, flags unhappy clients before they post, and drafts replies for you to approve.',
         svc_process_h3: 'Process Automation',
         svc_process_p: 'Connect your tools. Eliminate copy-paste. Run on autopilot.',
         svc_analytics_h3: 'Analytics & Reports',
         svc_analytics_p: 'Weekly reports on bookings, no-shows, and reactivations — sent straight to your phone.',
         svc_crm_h3: 'CRM Integration',
-        svc_crm_p: 'Google Sheets, Notion, or your existing patient system — synced automatically.',
+        svc_crm_p: 'Google Sheets, Notion, or your existing client system — synced automatically.',
         svc_workflows_h3: 'Custom AI Workflows',
         svc_workflows_p: 'Need something specific? We build n8n-powered automations for your exact process.',
         cases_eyebrow: 'Featured case',
@@ -1728,14 +1743,14 @@
       },
       ru: {
         nav_services: 'Услуги', nav_cases: 'Кейсы', nav_contact: 'Контакт', nav_cta: 'Начать проект',
-        hero_eyebrow: 'AI для стоматологий',
-        hero_h1_line1: 'Пациенты, которые пропали,', hero_h1_line2: 'не потеряны. Они', hero_h1_accent: 'не отозваны.',
-        hero_sub: 'Мы пишем каждому пациенту, который не был на приёме 3–6+ месяцев, получаем ответ и ставим подтверждённую запись в ваш календарь — а не ещё один лид, который нужно обзванивать.',
+        hero_eyebrow: 'AI для бизнесов по записи',
+        hero_h1_line1: 'Клиенты, которые пропали,', hero_h1_line2: 'не потеряны. Они', hero_h1_accent: 'просрочены.',
+        hero_sub: 'Мы пишем каждому клиенту, который не был на приёме неделями или месяцами, получаем ответ и ставим подтверждённую запись в ваш календарь — а не ещё один лид, который нужно обзванивать.',
         hero_cta1: 'Подключить Win-Back Engine →', hero_cta2: 'Смотреть, как это работает',
         phone_header_name: 'Riverside Dental — бот напоминаний', phone_header_status: 'в сети',
         phone_msg_1: 'Здравствуйте, Сара, прошло 4 месяца с последней чистки. У доктора Ким есть окно в четверг в 14:00 — записать?',
         phone_msg_2: 'Ой да, я как раз собиралась записаться 🙏',
-        recall_caption: 'Один пациент, один цикл возврата',
+        recall_caption: 'Один клиент, один цикл возврата',
         recall_label_1: '8 мес назад', recall_label_2: '6 мес назад', recall_label_3: '4 мес назад',
         recall_label_4: '3 мес назад', recall_label_5: 'Молчание', recall_label_6: 'Запись оформлена',
         about_eyebrow: 'Кто за этим стоит', about_h2: 'Привет, я Владислав.',
@@ -1743,19 +1758,19 @@
         about_location: 'Базируюсь в Братиславе · Работаю с бизнесами по всему миру',
         services_eyebrow: 'Что мы автоматизируем', services_h2: 'Системы, которые заполняют ваше расписание.',
         svc_winback_h3: 'Win-Back Engine',
-        svc_winback_p: 'Пишет каждому пациенту, который не был 3–6+ месяцев, получает ответ и ставит подтверждённый слот в календарь — а не просто имя в списке.',
+        svc_winback_p: 'Пишет каждому клиенту, который не был 3–6+ месяцев, получает ответ и ставит подтверждённый слот в календарь — а не просто имя в списке.',
         svc_noshow_h3: 'Снижение неявок',
         svc_noshow_p: 'Автоматические напоминания и подтверждения перед каждым приёмом. Меньше пустых кресел, меньше времени на звонки.',
         svc_booking_h3: 'Бот записи',
         svc_booking_p: 'Нет сайта или CRM? Бот записи в WhatsApp или Telegram сразу ставит приём в ваш календарь.',
         svc_reviews_h3: 'Управление отзывами с AI',
-        svc_reviews_p: 'Просит отзыв после каждого визита, замечает недовольных пациентов до того, как они напишут публично, и готовит ответ на согласование.',
+        svc_reviews_p: 'Просит отзыв после каждого визита, замечает недовольных клиентов до того, как они напишут публично, и готовит ответ на согласование.',
         svc_process_h3: 'Автоматизация процессов',
         svc_process_p: 'Соединяем ваши инструменты. Убираем copy-paste. Всё работает само.',
         svc_analytics_h3: 'Аналитика и отчёты',
         svc_analytics_p: 'Еженедельные отчёты по записям, неявкам и возвратам — прямо на телефон.',
         svc_crm_h3: 'Интеграция с CRM',
-        svc_crm_p: 'Google Sheets, Notion или ваша текущая система пациентов — синхронизация автоматическая.',
+        svc_crm_p: 'Google Sheets, Notion или ваша текущая система клиентов — синхронизация автоматическая.',
         svc_workflows_h3: 'Индивидуальные AI-сценарии',
         svc_workflows_p: 'Нужно что-то особенное? Строим автоматизации на n8n под ваш процесс.',
         cases_eyebrow: 'Избранный кейс',
@@ -1767,14 +1782,14 @@
       },
       ua: {
         nav_services: 'Послуги', nav_cases: 'Кейси', nav_contact: 'Контакт', nav_cta: 'Почати проект',
-        hero_eyebrow: 'AI для стоматологій',
-        hero_h1_line1: 'Пацієнти, які зникли,', hero_h1_line2: 'не втрачені. Вони', hero_h1_accent: 'не відкликані.',
-        hero_sub: 'Ми пишемо кожному пацієнту, який не був на прийомі 3–6+ місяців, отримуємо відповідь і ставимо підтверджений запис у ваш календар — а не ще один лід, який треба обдзвонювати.',
+        hero_eyebrow: 'AI для бізнесів за записом',
+        hero_h1_line1: 'Клієнти, які зникли,', hero_h1_line2: 'не втрачені. Вони', hero_h1_accent: 'прострочені.',
+        hero_sub: 'Ми пишемо кожному клієнту, який не був на прийомі тижнями чи місяцями, отримуємо відповідь і ставимо підтверджений запис у ваш календар — а не ще один лід, який треба обдзвонювати.',
         hero_cta1: 'Підключити Win-Back Engine →', hero_cta2: 'Подивитись, як це працює',
         phone_header_name: 'Riverside Dental — бот нагадувань', phone_header_status: 'онлайн',
         phone_msg_1: 'Вітаю, Саро, минуло 4 місяці з останньої чистки. У лікаря Кім є вікно у четвер о 14:00 — записати?',
         phone_msg_2: 'Ой так, я якраз збиралась записатись 🙏',
-        recall_caption: 'Один пацієнт, один цикл повернення',
+        recall_caption: 'Один клієнт, один цикл повернення',
         recall_label_1: '8 міс тому', recall_label_2: '6 міс тому', recall_label_3: '4 міс тому',
         recall_label_4: '3 міс тому', recall_label_5: 'Тиша', recall_label_6: 'Записаний',
         about_eyebrow: 'Хто за цим стоїть', about_h2: 'Привіт, я Владислав.',
@@ -1782,19 +1797,19 @@
         about_location: 'Базуюся в Братиславі · Працюю з бізнесами по всьому світу',
         services_eyebrow: 'Що ми автоматизуємо', services_h2: 'Системи, які заповнюють ваш розклад.',
         svc_winback_h3: 'Win-Back Engine',
-        svc_winback_p: "Пише кожному пацієнту, який не був 3–6+ місяців, отримує відповідь і ставить підтверджений слот у календар — а не просто ім'я у списку.",
+        svc_winback_p: "Пише кожному клієнту, який не був 3–6+ місяців, отримує відповідь і ставить підтверджений слот у календар — а не просто ім'я у списку.",
         svc_noshow_h3: 'Зниження неявок',
         svc_noshow_p: 'Автоматичні нагадування та підтвердження перед кожним прийомом. Менше порожніх крісел, менше часу на дзвінки.',
         svc_booking_h3: 'Бот запису',
         svc_booking_p: 'Немає сайту чи CRM? Бот запису у WhatsApp або Telegram одразу ставить прийом у ваш календар.',
         svc_reviews_h3: 'AI-керування відгуками',
-        svc_reviews_p: "Просить відгук після кожного візиту, помічає незадоволених пацієнтів раніше, ніж вони напишуть публічно, і готує відповідь на узгодження.",
+        svc_reviews_p: "Просить відгук після кожного візиту, помічає незадоволених клієнтів раніше, ніж вони напишуть публічно, і готує відповідь на узгодження.",
         svc_process_h3: 'Автоматизація процесів',
         svc_process_p: "З'єднуємо ваші інструменти. Прибираємо copy-paste. Все працює само.",
         svc_analytics_h3: 'Аналітика та звіти',
         svc_analytics_p: 'Щотижневі звіти про записи, неявки та повернення — прямо на телефон.',
         svc_crm_h3: 'Інтеграція з CRM',
-        svc_crm_p: 'Google Sheets, Notion або ваша поточна система пацієнтів — синхронізація автоматична.',
+        svc_crm_p: 'Google Sheets, Notion або ваша поточна система клієнтів — синхронізація автоматична.',
         svc_workflows_h3: 'Індивідуальні AI-сценарії',
         svc_workflows_p: 'Потрібно щось особливе? Будуємо автоматизації на n8n під ваш процес.',
         cases_eyebrow: 'Обраний кейс',
@@ -1806,14 +1821,14 @@
       },
       sk: {
         nav_services: 'Služby', nav_cases: 'Prípady', nav_contact: 'Kontakt', nav_cta: 'Začať projekt',
-        hero_eyebrow: 'AI pre zubné ambulancie',
-        hero_h1_line1: 'Pacienti, ktorí zmizli,', hero_h1_line2: 'nie sú stratení. Sú', hero_h1_accent: 'neodvolaní.',
-        hero_sub: 'Napíšeme každému pacientovi, ktorý nebol na prehliadke 3–6+ mesiacov, získame odpoveď a dáme potvrdený termín do vášho kalendára — nie ďalší kontakt na obvolávanie.',
+        hero_eyebrow: 'AI pre firmy s objednávkami',
+        hero_h1_line1: 'Klienti, ktorí zmizli,', hero_h1_line2: 'nie sú stratení. Sú', hero_h1_accent: 'oneskorení.',
+        hero_sub: 'Napíšeme každému klientovi, ktorý nebol na prehliadke týždne či mesiace, získame odpoveď a dáme potvrdený termín do vášho kalendára — nie ďalší kontakt na obvolávanie.',
         hero_cta1: 'Získať Win-Back Engine →', hero_cta2: 'Pozrieť, ako to funguje',
         phone_header_name: 'Riverside Dental — pripomínací bot', phone_header_status: 'online',
         phone_msg_1: 'Dobrý deň, Sarah, uplynuli 4 mesiace od poslednej hygieny. Dr. Kim má voľný termín vo štvrtok o 14:00 — mám ho rezervovať?',
         phone_msg_2: 'Áno, práve som sa chystala objednať 🙏',
-        recall_caption: 'Jeden pacient, jeden cyklus návratu',
+        recall_caption: 'Jeden klient, jeden cyklus návratu',
         recall_label_1: 'pred 8 mes.', recall_label_2: 'pred 6 mes.', recall_label_3: 'pred 4 mes.',
         recall_label_4: 'pred 3 mes.', recall_label_5: 'Ticho', recall_label_6: 'Objednaný',
         about_eyebrow: 'Kto za tým stojí', about_h2: 'Ahoj, som Vladyslav.',
@@ -1821,19 +1836,19 @@
         about_location: 'Sídlim v Bratislave · Spolupracujem s firmami z celého sveta',
         services_eyebrow: 'Čo automatizujeme', services_h2: 'Systémy, ktoré zapĺňajú váš rozvrh.',
         svc_winback_h3: 'Win-Back Engine',
-        svc_winback_p: 'Napíše každému pacientovi, ktorý nebol 3–6+ mesiacov, získa odpoveď a dá potvrdený termín do kalendára — nie len meno v zozname.',
+        svc_winback_p: 'Napíše každému klientovi, ktorý nebol 3–6+ mesiacov, získa odpoveď a dá potvrdený termín do kalendára — nie len meno v zozname.',
         svc_noshow_h3: 'Zníženie neúčasti',
         svc_noshow_p: 'Automatické pripomienky a potvrdenia pred každou návštevou. Menej prázdnych kresiel, menej času na telefonovanie.',
         svc_booking_h3: 'Rezervačný bot',
         svc_booking_p: 'Nemáte web ani CRM? Rezervačný bot na WhatsApp či Telegrame dá termín rovno do vášho kalendára.',
         svc_reviews_h3: 'AI správa recenzií',
-        svc_reviews_p: 'Požiada o recenziu po každej návšteve, odhalí nespokojných pacientov skôr, než napíšu verejne, a pripraví odpoveď na schválenie.',
+        svc_reviews_p: 'Požiada o recenziu po každej návšteve, odhalí nespokojných klientov skôr, než napíšu verejne, a pripraví odpoveď na schválenie.',
         svc_process_h3: 'Automatizácia procesov',
         svc_process_p: 'Prepojíme vaše nástroje. Odstránime copy-paste. Všetko beží samo.',
         svc_analytics_h3: 'Analytika a reporty',
         svc_analytics_p: 'Týždenné reporty o rezerváciách, neúčasti a návratoch — priamo do telefónu.',
         svc_crm_h3: 'Integrácia CRM',
-        svc_crm_p: 'Google Sheets, Notion alebo váš existujúci systém pacientov — synchronizácia automaticky.',
+        svc_crm_p: 'Google Sheets, Notion alebo váš existujúci systém klientov — synchronizácia automaticky.',
         svc_workflows_h3: 'Vlastné AI workflow',
         svc_workflows_p: 'Potrebujete niečo špecifické? Postavíme automatizácie na n8n presne pre váš proces.',
         cases_eyebrow: 'Vybraný prípad',
