@@ -13,7 +13,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
 
   <style>
     /* ─── Tokens ─────────────────────────────────────────────── */
@@ -446,8 +446,8 @@
     }
 
     .hero-title {
-      font-family: var(--font-display);
-      font-weight: 800;
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
       font-size: clamp(38px, 5vw, 64px);
       line-height: 1.1;
       letter-spacing: -0.01em;
@@ -455,19 +455,7 @@
       margin-top: 16px;
     }
 
-    .accent-text {
-      color: var(--flow);
-    }
-
-    .hero-tagline {
-      font-family: var(--font-body);
-      font-weight: 500;
-      font-size: 16px;
-      color: var(--ink-muted);
-      margin-top: 12px;
-    }
-
-    .hero-tagline em {
+    .hero-title em {
       font-style: italic;
       color: var(--flow);
     }
@@ -1421,11 +1409,7 @@
 
           <span class="hero-eyebrow reveal reveal-d1" data-i18n="hero_eyebrow">AI for appointment-based businesses</span>
 
-          <h1 class="hero-title reveal reveal-d2">
-            <span data-i18n="hero_h1_line1">Clients who went quiet</span><br><span data-i18n="hero_h1_line2">aren't lost. They're</span> <span class="accent-text" data-i18n="hero_h1_accent">overdue.</span>
-          </h1>
-
-          <p class="hero-tagline reveal reveal-d2">Automate what <em>should flow</em>.</p>
+          <h1 class="hero-title reveal reveal-d2">Automate what <em>should flow</em>.</h1>
 
           <p class="hero-sub reveal reveal-d3" data-i18n="hero_sub">We message every client who hasn't booked in weeks or months, get them back on your calendar, and hand your front desk a confirmed slot — not another lead to chase.</p>
 
@@ -1442,13 +1426,13 @@
               <div class="phone-header">
                 <span class="phone-avatar">🦷</span>
                 <div>
-                  <div class="phone-header-name" data-i18n="phone_header_name">Riverside Dental — Recall Bot</div>
+                  <div class="phone-header-name" data-i18n="phone_header_name">Recall Bot</div>
                   <div class="phone-header-status" data-i18n="phone_header_status">online</div>
                 </div>
               </div>
               <div class="phone-messages">
                 <div class="msg-bubble bot">
-                  <span data-i18n="phone_msg_1">Hi Sarah, it's been 4 months since your last cleaning. Dr. Kim has a slot Thursday at 2:00 PM — want it?</span>
+                  <span data-i18n="phone_msg_1">Hi Sarah, it's been 4 months since your last visit. Dr. Kim has a slot Thursday at 2:00 PM — want it?</span>
                   <span class="msg-time">09:14</span>
                 </div>
                 <div class="msg-bubble user">
@@ -1705,11 +1689,10 @@
       en: {
         nav_services: 'Services', nav_cases: 'Cases', nav_contact: 'Contact', nav_cta: 'Start project',
         hero_eyebrow: 'AI for appointment-based businesses',
-        hero_h1_line1: "Clients who went quiet", hero_h1_line2: "aren't lost. They're", hero_h1_accent: 'overdue.',
         hero_sub: "We message every client who hasn't booked in weeks or months, get them back on your calendar, and hand your front desk a confirmed slot — not another lead to chase.",
         hero_cta1: 'Get your Win-Back Engine →', hero_cta2: 'See it in action',
-        phone_header_name: 'Riverside Dental — Recall Bot', phone_header_status: 'online',
-        phone_msg_1: "Hi Sarah, it's been 4 months since your last cleaning. Dr. Kim has a slot Thursday at 2:00 PM — want it?",
+        phone_header_name: 'Recall Bot', phone_header_status: 'online',
+        phone_msg_1: "Hi Sarah, it's been 4 months since your last visit. Dr. Kim has a slot Thursday at 2:00 PM — want it?",
         phone_msg_2: "Oh yes, I've been meaning to book 🙏",
         recall_caption: 'One client, one recall cycle',
         recall_label_1: '8mo ago', recall_label_2: '6mo ago', recall_label_3: '4mo ago',
@@ -1744,11 +1727,10 @@
       ru: {
         nav_services: 'Услуги', nav_cases: 'Кейсы', nav_contact: 'Контакт', nav_cta: 'Начать проект',
         hero_eyebrow: 'AI для бизнесов по записи',
-        hero_h1_line1: 'Клиенты, которые пропали,', hero_h1_line2: 'не потеряны. Они', hero_h1_accent: 'просрочены.',
         hero_sub: 'Мы пишем каждому клиенту, который не был на приёме неделями или месяцами, получаем ответ и ставим подтверждённую запись в ваш календарь — а не ещё один лид, который нужно обзванивать.',
         hero_cta1: 'Подключить Win-Back Engine →', hero_cta2: 'Смотреть, как это работает',
-        phone_header_name: 'Riverside Dental — бот напоминаний', phone_header_status: 'в сети',
-        phone_msg_1: 'Здравствуйте, Сара, прошло 4 месяца с последней чистки. У доктора Ким есть окно в четверг в 14:00 — записать?',
+        phone_header_name: 'Бот напоминаний', phone_header_status: 'в сети',
+        phone_msg_1: 'Здравствуйте, Сара, прошло 4 месяца с последнего визита. У доктора Ким есть окно в четверг в 14:00 — записать?',
         phone_msg_2: 'Ой да, я как раз собиралась записаться 🙏',
         recall_caption: 'Один клиент, один цикл возврата',
         recall_label_1: '8 мес назад', recall_label_2: '6 мес назад', recall_label_3: '4 мес назад',
@@ -1783,11 +1765,10 @@
       ua: {
         nav_services: 'Послуги', nav_cases: 'Кейси', nav_contact: 'Контакт', nav_cta: 'Почати проект',
         hero_eyebrow: 'AI для бізнесів за записом',
-        hero_h1_line1: 'Клієнти, які зникли,', hero_h1_line2: 'не втрачені. Вони', hero_h1_accent: 'прострочені.',
         hero_sub: 'Ми пишемо кожному клієнту, який не був на прийомі тижнями чи місяцями, отримуємо відповідь і ставимо підтверджений запис у ваш календар — а не ще один лід, який треба обдзвонювати.',
         hero_cta1: 'Підключити Win-Back Engine →', hero_cta2: 'Подивитись, як це працює',
-        phone_header_name: 'Riverside Dental — бот нагадувань', phone_header_status: 'онлайн',
-        phone_msg_1: 'Вітаю, Саро, минуло 4 місяці з останньої чистки. У лікаря Кім є вікно у четвер о 14:00 — записати?',
+        phone_header_name: 'Бот нагадувань', phone_header_status: 'онлайн',
+        phone_msg_1: 'Вітаю, Саро, минуло 4 місяці з останнього візиту. У лікаря Кім є вікно у четвер о 14:00 — записати?',
         phone_msg_2: 'Ой так, я якраз збиралась записатись 🙏',
         recall_caption: 'Один клієнт, один цикл повернення',
         recall_label_1: '8 міс тому', recall_label_2: '6 міс тому', recall_label_3: '4 міс тому',
@@ -1822,11 +1803,10 @@
       sk: {
         nav_services: 'Služby', nav_cases: 'Prípady', nav_contact: 'Kontakt', nav_cta: 'Začať projekt',
         hero_eyebrow: 'AI pre firmy s objednávkami',
-        hero_h1_line1: 'Klienti, ktorí zmizli,', hero_h1_line2: 'nie sú stratení. Sú', hero_h1_accent: 'oneskorení.',
         hero_sub: 'Napíšeme každému klientovi, ktorý nebol na prehliadke týždne či mesiace, získame odpoveď a dáme potvrdený termín do vášho kalendára — nie ďalší kontakt na obvolávanie.',
         hero_cta1: 'Získať Win-Back Engine →', hero_cta2: 'Pozrieť, ako to funguje',
-        phone_header_name: 'Riverside Dental — pripomínací bot', phone_header_status: 'online',
-        phone_msg_1: 'Dobrý deň, Sarah, uplynuli 4 mesiace od poslednej hygieny. Dr. Kim má voľný termín vo štvrtok o 14:00 — mám ho rezervovať?',
+        phone_header_name: 'Pripomínací bot', phone_header_status: 'online',
+        phone_msg_1: 'Dobrý deň, Sarah, uplynuli 4 mesiace od poslednej návštevy. Dr. Kim má voľný termín vo štvrtok o 14:00 — mám ho rezervovať?',
         phone_msg_2: 'Áno, práve som sa chystala objednať 🙏',
         recall_caption: 'Jeden klient, jeden cyklus návratu',
         recall_label_1: 'pred 8 mes.', recall_label_2: 'pred 6 mes.', recall_label_3: 'pred 4 mes.',
