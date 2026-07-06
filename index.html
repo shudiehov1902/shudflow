@@ -1554,16 +1554,16 @@
 
       <!-- Left — description -->
       <div class="case-left">
-        <span class="case-tag">Healthcare &middot; Lead Automation</span>
-        <h2>From web form to qualified lead in seconds</h2>
-        <p>Built a full AI-powered lead intake system: multilingual landing page, Telegram AI agent, automated email drafts, calendar events, and a weekly business analytics report — all without auto-sending anything to the client.</p>
+        <span class="case-tag" data-i18n="case_tag">Healthcare &middot; Lead Automation</span>
+        <h2 data-i18n="case_h2">From web form to qualified lead in seconds</h2>
+        <p data-i18n="case_p">Built a full AI-powered lead intake system: multilingual landing page, Telegram AI agent, automated email drafts, calendar events, and a weekly business analytics report — all without auto-sending anything to the client.</p>
 
         <ul class="case-features">
-          <li><span class="check-icon">✓</span>4-language landing page (RU/UA/EN/SK)</li>
-          <li><span class="check-icon">✓</span>AI triage with priority scoring (High / Medium / Low)</li>
-          <li><span class="check-icon">✓</span>Telegram patient AI agent with memory</li>
-          <li><span class="check-icon">✓</span>Quality Checker before every email draft</li>
-          <li><span class="check-icon">✓</span>Weekly PDF analytics reports</li>
+          <li><span class="check-icon">✓</span><span data-i18n="case_feature_1">4-language landing page (RU/UA/EN/SK)</span></li>
+          <li><span class="check-icon">✓</span><span data-i18n="case_feature_2">AI triage with priority scoring (High / Medium / Low)</span></li>
+          <li><span class="check-icon">✓</span><span data-i18n="case_feature_3">Telegram patient AI agent with memory</span></li>
+          <li><span class="check-icon">✓</span><span data-i18n="case_feature_4">Quality Checker before every email draft</span></li>
+          <li><span class="check-icon">✓</span><span data-i18n="case_feature_5">Weekly PDF analytics reports</span></li>
         </ul>
 
         <div class="case-stack">
@@ -1598,25 +1598,25 @@
   <section id="how-it-works" aria-label="How it works">
 
     <div class="section-header section-header-reveal" id="howHeader">
-      <span class="section-eyebrow">Process</span>
-      <h2 class="section-title">How it works</h2>
+      <span class="section-eyebrow" data-i18n="how_eyebrow">Process</span>
+      <h2 class="section-title" data-i18n="how_h2">How it works</h2>
     </div>
 
     <div class="steps-grid" id="stepsGrid">
       <div class="step">
         <span class="step-number">01</span>
-        <h3>Discovery call</h3>
-        <p>We learn your business, pain points, and goals. 30 minutes, no fluff.</p>
+        <h3 data-i18n="how_step1_h3">Discovery call</h3>
+        <p data-i18n="how_step1_p">We learn your business, pain points, and goals. 30 minutes, no fluff.</p>
       </div>
       <div class="step">
         <span class="step-number">02</span>
-        <h3>We build</h3>
-        <p>Custom AI workflow built in n8n. Tested thoroughly. Reviewed with you before launch.</p>
+        <h3 data-i18n="how_step2_h3">We build</h3>
+        <p data-i18n="how_step2_p">Custom AI workflow built in n8n. Tested thoroughly. Reviewed with you before launch.</p>
       </div>
       <div class="step">
         <span class="step-number">03</span>
-        <h3>You flow</h3>
-        <p>Your system runs 24/7. We monitor, support, and improve it over time.</p>
+        <h3 data-i18n="how_step3_h3">You flow</h3>
+        <p data-i18n="how_step3_p">Your system runs 24/7. We monitor, support, and improve it over time.</p>
       </div>
     </div>
 
@@ -1647,8 +1647,8 @@
         <div class="chat-messages" id="chatMessages"></div>
         <div class="chat-input-area">
           <input type="text" class="chat-input" id="chatInput"
-                 placeholder="Type your message..." autocomplete="off" />
-          <button class="chat-send-btn" id="chatSend">Send</button>
+                 data-i18n-placeholder="chat_placeholder" placeholder="Type your message..." autocomplete="off" />
+          <button class="chat-send-btn" id="chatSend" data-i18n="chat_send">Send</button>
         </div>
       </div>
     </div>
@@ -1718,9 +1718,25 @@
         svc_workflows_h3: 'Custom AI Workflows',
         svc_workflows_p: 'Need something specific? We build n8n-powered automations for your exact process.',
         cases_eyebrow: 'Featured case',
+        case_tag: 'Healthcare · Lead Automation',
+        case_h2: 'From web form to qualified lead in seconds',
+        case_p: 'Built a full AI-powered lead intake system: multilingual landing page, Telegram AI agent, automated email drafts, calendar events, and a weekly business analytics report — all without auto-sending anything to the client.',
+        case_feature_1: '4-language landing page (RU/UA/EN/SK)',
+        case_feature_2: 'AI triage with priority scoring (High / Medium / Low)',
+        case_feature_3: 'Telegram patient AI agent with memory',
+        case_feature_4: 'Quality Checker before every email draft',
+        case_feature_5: 'Weekly PDF analytics reports',
+        how_eyebrow: 'Process', how_h2: 'How it works',
+        how_step1_h3: 'Discovery call', how_step1_p: 'We learn your business, pain points, and goals. 30 minutes, no fluff.',
+        how_step2_h3: 'We build', how_step2_p: 'Custom AI workflow built in n8n. Tested thoroughly. Reviewed with you before launch.',
+        how_step3_h3: 'You flow', how_step3_p: 'Your system runs 24/7. We monitor, support, and improve it over time.',
         contact_eyebrow: "Let's work together", contact_h2: 'Tell us about your project',
         contact_sub: 'Our AI agent will ask a few questions and send us a brief. No forms, no waiting.',
         contact_cta1: 'Chat in Telegram →', contact_cta2: 'Chat here', contact_cta3: 'Book a call →',
+        chat_placeholder: 'Type your message...', chat_send: 'Send',
+        chat_typing: 'Shudflow AI is typing...',
+        chat_greeting: "Hi! I'm the Shudflow assistant. What kind of business do you run?",
+        chat_error: 'Sorry, something went wrong. Try the Telegram chat instead, or refresh the page.',
         footer_tagline: 'Practical AI automation for dental clinics.',
         footer_copy: '© 2026 Shudflow by Vladyslav Shudiehov'
       },
@@ -1756,9 +1772,25 @@
         svc_workflows_h3: 'Индивидуальные AI-сценарии',
         svc_workflows_p: 'Нужно что-то особенное? Строим автоматизации на n8n под ваш процесс.',
         cases_eyebrow: 'Избранный кейс',
+        case_tag: 'Здравоохранение · Автоматизация лидов',
+        case_h2: 'От веб-формы до квалифицированного лида за секунды',
+        case_p: 'Построили полноценную AI-систему приёма заявок: мультиязычный лендинг, Telegram AI-агент, автоматические черновики писем, события в календаре и еженедельный аналитический отчёт — при этом ничего не отправляется клиенту автоматически.',
+        case_feature_1: 'Лендинг на 4 языках (RU/UA/EN/SK)',
+        case_feature_2: 'AI-сортировка заявок по приоритету (высокий / средний / низкий)',
+        case_feature_3: 'Telegram AI-агент для пациентов с памятью',
+        case_feature_4: 'Проверка качества перед каждым черновиком письма',
+        case_feature_5: 'Еженедельные PDF-отчёты с аналитикой',
+        how_eyebrow: 'ПРОЦЕСС', how_h2: 'Как это работает',
+        how_step1_h3: 'Знакомство', how_step1_p: 'Изучаем ваш бизнес, боли и цели. 30 минут, без воды.',
+        how_step2_h3: 'Собираем', how_step2_p: 'Кастомный AI-воркфлоу на n8n. Тщательно тестируем. Согласуем с вами перед запуском.',
+        how_step3_h3: 'Работает само', how_step3_p: 'Система работает 24/7. Мы следим, поддерживаем и улучшаем её со временем.',
         contact_eyebrow: 'Давайте работать вместе', contact_h2: 'Расскажите о своём проекте',
         contact_sub: 'Наш AI-агент задаст несколько вопросов и пришлёт нам бриф. Никаких форм, никакого ожидания.',
         contact_cta1: 'Написать в Telegram →', contact_cta2: 'Написать здесь', contact_cta3: 'Забронировать звонок →',
+        chat_placeholder: 'Введите сообщение...', chat_send: 'Отправить',
+        chat_typing: 'Shudflow AI печатает...',
+        chat_greeting: 'Привет! Я ассистент Shudflow. Каким бизнесом вы занимаетесь?',
+        chat_error: 'Извините, что-то пошло не так. Попробуйте написать в Telegram или обновите страницу.',
         footer_tagline: 'Практичная AI-автоматизация для стоматологических клиник.',
         footer_copy: '© 2026 Shudflow от Vladyslav Shudiehov'
       },
@@ -1794,9 +1826,25 @@
         svc_workflows_h3: 'Індивідуальні AI-сценарії',
         svc_workflows_p: 'Потрібно щось особливе? Будуємо автоматизації на n8n під ваш процес.',
         cases_eyebrow: 'Обраний кейс',
+        case_tag: "Охорона здоров'я · Автоматизація лідів",
+        case_h2: 'Від веб-форми до кваліфікованого ліда за секунди',
+        case_p: "Побудували повноцінну AI-систему прийому заявок: багатомовний лендинг, Telegram AI-агент, автоматичні чернетки листів, події в календарі та щотижневий аналітичний звіт — при цьому нічого не надсилається клієнту автоматично.",
+        case_feature_1: 'Лендинг на 4 мовах (RU/UA/EN/SK)',
+        case_feature_2: 'AI-сортування заявок за пріоритетом (високий / середній / низький)',
+        case_feature_3: "Telegram AI-агент для пацієнтів з пам'яттю",
+        case_feature_4: 'Перевірка якості перед кожною чернеткою листа',
+        case_feature_5: 'Щотижневі PDF-звіти з аналітикою',
+        how_eyebrow: 'ПРОЦЕС', how_h2: 'Як це працює',
+        how_step1_h3: 'Знайомство', how_step1_p: 'Вивчаємо ваш бізнес, болі та цілі. 30 хвилин, без води.',
+        how_step2_h3: 'Будуємо', how_step2_p: 'Кастомний AI-воркflow на n8n. Ретельно тестуємо. Погоджуємо з вами перед запуском.',
+        how_step3_h3: 'Працює само', how_step3_p: 'Система працює 24/7. Ми стежимо, підтримуємо і покращуємо її з часом.',
         contact_eyebrow: 'Давайте працювати разом', contact_h2: 'Розкажіть про свій проект',
         contact_sub: 'Наш AI-агент поставить кілька запитань і надішле нам бриф. Жодних форм, жодного очікування.',
         contact_cta1: 'Написати в Telegram →', contact_cta2: 'Написати тут', contact_cta3: 'Забронювати дзвінок →',
+        chat_placeholder: 'Введіть повідомлення...', chat_send: 'Надіслати',
+        chat_typing: 'Shudflow AI друкує...',
+        chat_greeting: 'Привіт! Я асистент Shudflow. Яким бізнесом ви займаєтесь?',
+        chat_error: 'Вибачте, щось пішло не так. Спробуйте написати в Telegram або оновіть сторінку.',
         footer_tagline: 'Практична AI-автоматизація для стоматологічних клінік.',
         footer_copy: '© 2026 Shudflow від Vladyslav Shudiehov'
       },
@@ -1832,9 +1880,25 @@
         svc_workflows_h3: 'Vlastné AI workflow',
         svc_workflows_p: 'Potrebujete niečo špecifické? Postavíme automatizácie na n8n presne pre váš proces.',
         cases_eyebrow: 'Vybraný prípad',
+        case_tag: 'Zdravotníctvo · Automatizácia leadov',
+        case_h2: 'Od webového formulára po kvalifikovaný lead za sekundy',
+        case_p: 'Postavili sme kompletný AI systém na spracovanie dopytov: viacjazyčný landing page, Telegram AI agent, automatické návrhy e-mailov, kalendárové udalosti a týždenný analytický report — pričom nič sa neposiela klientovi automaticky.',
+        case_feature_1: 'Landing page v 4 jazykoch (RU/UA/EN/SK)',
+        case_feature_2: 'AI triedenie dopytov podľa priority (vysoká / stredná / nízka)',
+        case_feature_3: 'Telegram AI agent pre pacientov s pamäťou',
+        case_feature_4: 'Kontrola kvality pred každým návrhom e-mailu',
+        case_feature_5: 'Týždenné PDF reporty s analytikou',
+        how_eyebrow: 'PROCES', how_h2: 'Ako to funguje',
+        how_step1_h3: 'Zoznámenie', how_step1_p: 'Spoznáme váš biznis, bolesti a ciele. 30 minút, bez zbytočností.',
+        how_step2_h3: 'Staviame', how_step2_p: 'Vlastný AI workflow postavený na n8n. Dôkladne otestovaný. Schválený s vami pred spustením.',
+        how_step3_h3: 'Funguje samo', how_step3_p: 'Systém beží 24/7. Monitorujeme, podporujeme a priebežne zlepšujeme.',
         contact_eyebrow: 'Poďme spolupracovať', contact_h2: 'Povedzte nám o svojom projekte',
         contact_sub: 'Náš AI agent položí niekoľko otázok a pošle nám brief. Žiadne formuláre, žiadne čakanie.',
         contact_cta1: 'Písať na Telegram →', contact_cta2: 'Písať tu', contact_cta3: 'Rezervovať hovor →',
+        chat_placeholder: 'Napíšte správu...', chat_send: 'Odoslať',
+        chat_typing: 'Shudflow AI píše...',
+        chat_greeting: 'Ahoj! Som asistent Shudflow. Akému biznisu sa venujete?',
+        chat_error: 'Prepáčte, niečo sa pokazilo. Skúste napísať na Telegram alebo obnovte stránku.',
         footer_tagline: 'Praktická AI automatizácia pre zubné ambulancie.',
         footer_copy: '© 2026 Shudflow od Vladyslav Shudiehov'
       }
@@ -1850,6 +1914,10 @@
       document.querySelectorAll('[data-i18n]').forEach(function (el) {
         var key = el.dataset.i18n;
         if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+        var key = el.dataset.i18nPlaceholder;
+        if (t[key] !== undefined) el.placeholder = t[key];
       });
       document.querySelectorAll('.nav__lang-btn').forEach(function (b) {
         b.classList.toggle('active', b.dataset.lang === lang);
@@ -2023,7 +2091,7 @@
       function showTyping() {
         typingEl = document.createElement('div');
         typingEl.className = 'bot-message';
-        typingEl.textContent = 'Shudflow AI is typing...';
+        typingEl.textContent = translations[activeLang].chat_typing;
         messages.appendChild(typingEl);
         scrollDown();
       }
@@ -2057,7 +2125,7 @@
           })
           .catch(function () {
             hideTyping();
-            addMessage('Sorry, something went wrong. Try the Telegram chat instead, or refresh the page.', 'bot');
+            addMessage(translations[activeLang].chat_error, 'bot');
           });
       }
 
@@ -2071,7 +2139,7 @@
             ? crypto.randomUUID()
             : (Date.now() + '-' + Math.random());
           setTimeout(function () {
-            addMessage('Hi! I\'m the Shudflow assistant. What kind of business do you run?', 'bot');
+            addMessage(translations[activeLang].chat_greeting, 'bot');
           }, 600);
         }
       });
