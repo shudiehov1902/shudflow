@@ -1,3 +1,5 @@
 .DS_Store
 .claude/
 dental-n8n/
+ops/umami/.env
+ops/umami/backups/
