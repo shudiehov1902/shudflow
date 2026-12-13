@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll): ops/ holds deployment notes for the analytics server, not site pages.
+exclude:
+  - ops

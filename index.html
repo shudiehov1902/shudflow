@@ -5,11 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Shudflow — AI product advisor for e-shops</title>
   <meta name="description" content="Shudflow recommends only products from your catalog, keeps the shopper's budget and answers in their language. Public launch 1 February 2027, free pilots for e-shops in January.">
+  <meta property="og:title" content="Shudflow — AI product advisor for e-shops">
+  <meta property="og:description" content="Recommends only products from your catalog, keeps the shopper's budget, answers in their language. Public launch 1 February 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shudflow.com/">
   <meta name="umami-website-id" content="c38e88c0-63d5-45c5-8b0d-3948494a268b">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts/fonts.css">
   <script src="analytics.js?v=1"></script>
   <style>
     :root {
@@ -52,7 +54,7 @@
     .js .block + .block { margin-top: 0; padding-top: 0; border-top: 0; }
     .js .block[hidden] { display: none; }
     h1 {
-      margin: 0; font-family: 'Literata', Georgia, serif; font-weight: 700;
+      margin: 0; font-family: 'Literata', Georgia, serif; font-weight: 600;
       font-size: clamp(36px, 6vw, 60px); line-height: 1.08; letter-spacing: -0.02em;
     }
     h1 span { color: var(--blue-deep); }
@@ -61,10 +63,11 @@
     .launch strong { color: var(--text); font-weight: 600; }
     .cta {
       display: inline-flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 36px;
-      padding: 0 28px; border-radius: 999px; background: var(--blue-deep); color: #fff;
-      font-weight: 600; font-size: 18px; text-decoration: none; transition: background .15s;
+      padding: 12px 28px; border-radius: 999px; background: var(--blue-deep); color: #fff; text-align: center;
+      font-weight: 600; font-size: 18px; line-height: 1.3; text-decoration: none; transition: background .15s;
     }
     .cta:hover { background: var(--blue-ink); }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     footer { border-top: 1px solid var(--border); }
     footer .wrap { padding-top: 24px; padding-bottom: 32px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--muted); font-size: 15px; }
     footer a { color: var(--text); }
@@ -81,9 +84,9 @@
     <div class="wrap">
       <a class="brand" href="./"><img src="logo.svg" alt="" width="30" height="30"><span>Shudflow</span></a>
       <nav class="langs" aria-label="Language">
-        <a href="#en" hreflang="en" lang="en" data-lang="en" aria-label="English" title="English">EN</a>
-        <a href="#sk" hreflang="sk" lang="sk" data-lang="sk" aria-label="Slovenčina" title="Slovenčina">SK</a>
-        <a href="#uk" hreflang="uk" lang="uk" data-lang="uk" aria-label="Українська" title="Українська">UK</a>
+        <a href="#en" hreflang="en" lang="en" data-lang="en" title="English">EN<span class="sr"> — English</span></a>
+        <a href="#sk" hreflang="sk" lang="sk" data-lang="sk" title="Slovenčina">SK<span class="sr"> — Slovenčina</span></a>
+        <a href="#uk" hreflang="uk" lang="uk" data-lang="uk" title="Українська">UA<span class="sr"> — Українська</span></a>
       </nav>
     </div>
   </header>
@@ -91,46 +94,51 @@
   <main>
     <div class="wrap">
       <section class="block" id="en" lang="en">
-        <h1>Shudflow — <span>AI product advisor</span> for e-shops</h1>
+        <h1>Shudflow — <span>AI product advisor</span> for e‑shops</h1>
         <p class="lead">Recommends only products from your catalog, keeps the shopper's budget, answers in their language.</p>
         <p class="launch"><strong>Public launch 1 February 2027</strong> — free pilots for e-shops in January.</p>
         <a class="cta" href="mailto:hello@shudflow.com" data-analytics-channel="email" data-analytics-placement="landing_en">Join the pilot</a>
       </section>
 
       <section class="block" id="sk" lang="sk">
-        <h1>Shudflow — <span>AI poradca</span> pre e-shopy</h1>
+        <h1>Shudflow — <span>AI poradca</span> pre e‑shopy</h1>
         <p class="lead">Odporúča len produkty z vášho katalógu, drží sa rozpočtu zákazníka a odpovedá v jeho jazyku.</p>
-        <p class="launch"><strong>Verejné spustenie 1. februára 2027</strong> — v januári bezplatné piloty pre e-shopy.</p>
-        <a class="cta" href="mailto:hello@shudflow.com" data-analytics-channel="email" data-analytics-placement="landing_sk">Pridajte sa k pilotu</a>
+        <p class="launch"><strong>Verejné spustenie 1. februára 2027</strong> — v januári bezplatný pilotný program pre e-shopy.</p>
+        <a class="cta" href="mailto:hello@shudflow.com" data-analytics-channel="email" data-analytics-placement="landing_sk">Zapojte sa do pilotného programu</a>
       </section>
 
       <section class="block" id="uk" lang="uk">
-        <h1>Shudflow — <span>AI-консультант</span> для інтернет-магазинів</h1>
+        <h1>Shudflow — <span>AI‑консультант</span> для інтернет-магазинів</h1>
         <p class="lead">Радить лише товари з вашого каталогу, тримається бюджету покупця й відповідає його мовою.</p>
-        <p class="launch"><strong>Публічний запуск — 1 лютого 2027</strong>, у січні — безкоштовні пілоти для інтернет-магазинів.</p>
-        <a class="cta" href="mailto:hello@shudflow.com" data-analytics-channel="email" data-analytics-placement="landing_uk">Долучитися до пілоту</a>
+        <p class="launch"><strong>Публічний запуск — 1 лютого 2027</strong>, у січні — безкоштовна пілотна програма для інтернет-магазинів.</p>
+        <a class="cta" href="mailto:hello@shudflow.com" data-analytics-channel="email" data-analytics-placement="landing_uk">Долучитися до пілотної програми</a>
       </section>
     </div>
   </main>
 
   <footer>
     <div class="wrap">
-      <span>Shudflow</span>
+      <span>Shudflow · Anonymous self-hosted analytics, no personal profiles.</span>
       <a href="mailto:hello@shudflow.com">hello@shudflow.com</a>
     </div>
   </footer>
 
   <script>
     // Without JavaScript all three languages are shown one after another. With it, one is shown:
-    // the one in the URL (#sk / #uk), else the browser's language (Slovak or Ukrainian), else English.
+    // the one in the URL (#sk / #uk), else the browser's language (Slovak, or Czech → Slovak; Ukrainian), else English.
     (function () {
       var langs = ['en', 'sk', 'uk'];
+      var titles = {
+        en: 'Shudflow — AI product advisor for e-shops',
+        sk: 'Shudflow — AI poradca pre e-shopy',
+        uk: 'Shudflow — AI-консультант для інтернет-магазинів',
+      };
       document.documentElement.classList.add('js');
       function fromBrowser() {
         var list = navigator.languages || [navigator.language || ''];
         for (var i = 0; i < list.length; i++) {
           var code = String(list[i]).slice(0, 2).toLowerCase();
-          if (code === 'sk') return 'sk';
+          if (code === 'sk' || code === 'cs') return 'sk';
           if (code === 'uk') return 'uk';
           if (code === 'en') return 'en';
         }
@@ -142,6 +150,7 @@
           document.querySelector('[data-lang="' + l + '"]').setAttribute('aria-current', l === lang ? 'true' : 'false');
         });
         document.documentElement.lang = lang;
+        document.title = titles[lang];
       }
       function current() {
         var hash = location.hash.slice(1);
